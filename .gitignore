@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+
+ML/document_management/chroma_db/
+ML/document_management/sample.pdf
