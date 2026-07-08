@@ -4,3 +4,4 @@ __pycache__/
 
 ML/document_management/chroma_db/
 ML/document_management/sample.pdf
+.env

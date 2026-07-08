@@ -1,0 +1,116 @@
+[
+    {
+        "id": "EMP001",
+        "name": "Rahul Sharma",
+        "department": "Frontend",
+        "skills": {
+            "React.js": 5,
+            "JavaScript": 5,
+            "HTML": 5,
+            "CSS": 5,
+            "Tailwind CSS": 4,
+            "Next.js": 4
+        },
+        "experience_years": 4,
+        "availability": 0.90,
+        "performance_score": 95,
+        "active_projects": 2,
+        "weekly_hours": 28,
+        "worked_with": ["EMP002", "EMP003", "EMP006"]
+    },
+    {
+        "id": "EMP002",
+        "name": "Priya Verma",
+        "department": "Backend",
+        "skills": {
+            "Python": 5,
+            "FastAPI": 5,
+            "JWT": 5,
+            "PostgreSQL": 4,
+            "REST API": 5,
+            "Docker": 3
+        },
+        "experience_years": 5,
+        "availability": 0.85,
+        "performance_score": 92,
+        "active_projects": 1,
+        "weekly_hours": 24,
+        "worked_with": ["EMP001", "EMP003", "EMP005"]
+    },
+    {
+        "id": "EMP003",
+        "name": "Aman Gupta",
+        "department": "Machine Learning",
+        "skills": {
+            "Python": 5,
+            "AI": 5,
+            "Machine Learning": 5,
+            "Sentence Transformers": 5,
+            "ChromaDB": 5,
+            "Whisper": 4,
+            "Scikit-learn": 5,
+            "TensorFlow": 4
+        },
+        "experience_years": 3,
+        "availability": 1.0,
+        "performance_score": 98,
+        "active_projects": 1,
+        "weekly_hours": 18,
+        "worked_with": ["EMP001", "EMP002", "EMP005"]
+    },
+    {
+        "id": "EMP004",
+        "name": "Riya Singh",
+        "department": "Testing",
+        "skills": {
+            "Selenium": 5,
+            "Pytest": 5,
+            "JUnit": 4,
+            "Automation Testing": 5,
+            "Jest": 4
+        },
+        "experience_years": 4,
+        "availability": 0.80,
+        "performance_score": 89,
+        "active_projects": 2,
+        "weekly_hours": 30,
+        "worked_with": ["EMP002", "EMP005"]
+    },
+    {
+        "id": "EMP005",
+        "name": "Arjun Patel",
+        "department": "DevOps",
+        "skills": {
+            "Docker": 5,
+            "Kubernetes": 5,
+            "AWS": 4,
+            "Linux": 5,
+            "CI/CD": 5,
+            "GitHub Actions": 4
+        },
+        "experience_years": 6,
+        "availability": 0.75,
+        "performance_score": 94,
+        "active_projects": 3,
+        "weekly_hours": 35,
+        "worked_with": ["EMP002", "EMP003", "EMP004"]
+    },
+    {
+        "id": "EMP006",
+        "name": "Sneha Kapoor",
+        "department": "UI/UX",
+        "skills": {
+            "Figma": 5,
+            "UI Design": 5,
+            "UX Research": 5,
+            "Wireframing": 5,
+            "Prototyping": 4
+        },
+        "experience_years": 3,
+        "availability": 0.95,
+        "performance_score": 91,
+        "active_projects": 1,
+        "weekly_hours": 20,
+        "worked_with": ["EMP001", "EMP004"]
+    }
+]

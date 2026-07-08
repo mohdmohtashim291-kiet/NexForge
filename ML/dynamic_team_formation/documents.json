@@ -1,0 +1,51 @@
+[
+    {
+        "title": "JWT Authentication Guide.pdf",
+        "tags": [
+            "JWT",
+            "Authentication",
+            "Security",
+            "FastAPI"
+        ]
+    },
+    {
+        "title": "React Component Guide.pdf",
+        "tags": [
+            "React",
+            "Frontend",
+            "JavaScript"
+        ]
+    },
+    {
+        "title": "Docker Deployment Guide.pdf",
+        "tags": [
+            "Docker",
+            "DevOps",
+            "Deployment"
+        ]
+    },
+    {
+        "title": "ChromaDB Vector Search.pdf",
+        "tags": [
+            "ChromaDB",
+            "Vector Database",
+            "AI"
+        ]
+    },
+    {
+        "title": "Sentence Transformers Tutorial.pdf",
+        "tags": [
+            "Sentence Transformers",
+            "Embeddings",
+            "NLP"
+        ]
+    },
+    {
+        "title": "PostgreSQL Database Design.pdf",
+        "tags": [
+            "PostgreSQL",
+            "Database",
+            "SQL"
+        ]
+    }
+]
